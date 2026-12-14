@@ -1,0 +1,5 @@
+DayCopy - Copyright (c) 2026 gao, MIT License (see LICENSE).
+
+Local inference uses Ollama (MIT) and model weights from their respective
+publishers, downloaded by the install scripts from official channels.
+Nothing third-party is redistributed in this repository.
